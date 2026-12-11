@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" fill="none" role="img" aria-label="Section divider">
+  <title>Liquid Glass Section Divider</title>
+  <defs>
+    <linearGradient id="lineGrad" x1="20" y1="12" x2="880" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#7DD3FC" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="72%" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="prismGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+  </defs>
+  <line x1="20" y1="12" x2="880" y2="12" stroke="url(#lineGrad)" stroke-width="1"/>
+  <circle cx="450" cy="12" r="5" fill="#38BDF8" fill-opacity="0.35" filter="url(#prismGlow)"/>
+  <path d="M450 6.5 L455.5 12 L450 17.5 L444.5 12 Z" fill="#0F172A" stroke="#BAE6FD" stroke-opacity="0.75" stroke-width="1"/>
+  <circle cx="450" cy="12" r="1.4" fill="#E0F2FE"/>
+</svg>

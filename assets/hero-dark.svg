@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" fill="none" role="img" aria-label="Jay-ar Saturno De Guzman — Full-Stack Web Developer">
+  <title>Jay-ar Saturno De Guzman — Full-Stack Web Developer</title>
+  <defs>
+    <clipPath id="stageClip">
+      <rect x="8" y="8" width="884" height="314" rx="26"/>
+    </clipPath>
+    <clipPath id="glassClip">
+      <rect x="26" y="24" width="848" height="282" rx="22"/>
+    </clipPath>
+
+    <!-- Deep Obsidian Liquid Backdrop -->
+    <linearGradient id="stageBg" x1="0" y1="0" x2="900" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A15"/>
+      <stop offset="50%" stop-color="#0B1224"/>
+      <stop offset="100%" stop-color="#070C18"/>
+    </linearGradient>
+
+    <!-- Subtle Architectural Grid Pattern -->
+    <pattern id="microGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="0.75"/>
+    </pattern>
+
+    <!-- Frosted Liquid Glass Plate Fill -->
+    <linearGradient id="glassFill" x1="26" y1="24" x2="874" y2="306" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="42%" stop-color="#E2E8F0" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.085"/>
+    </linearGradient>
+
+    <!-- Liquid Glass Specular Rim Refraction -->
+    <linearGradient id="glassRim" x1="26" y1="24" x2="874" y2="306" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="28%" stop-color="#BAE6FD" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="82%" stop-color="#818CF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Outer Stage Hairline Rim -->
+    <linearGradient id="stageRim" x1="8" y1="8" x2="892" y2="322" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.30"/>
+    </linearGradient>
+
+    <!-- Top Liquid Lens Curve Highlight -->
+    <linearGradient id="lensGlint" x1="450" y1="24" x2="450" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Diagonal Glass Sheen Sweep -->
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Frosted Pill Fill & Rim -->
+    <linearGradient id="pillFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="pillRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <!-- Center Hairline Accent -->
+    <linearGradient id="ruleGrad" x1="290" y1="0" x2="610" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Name Metallic Glass Gradient -->
+    <linearGradient id="nameGrad" x1="200" y1="96" x2="700" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+
+    <!-- Liquid Ambient Blurs -->
+    <filter id="orbBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="44"/>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    }
+    .orb-a {
+      animation: driftA 16s ease-in-out infinite alternate;
+      transform-origin: 185px 95px;
+    }
+    .orb-b {
+      animation: driftB 20s ease-in-out infinite alternate;
+      transform-origin: 720px 245px;
+    }
+    .orb-c {
+      animation: driftC 14s ease-in-out infinite alternate;
+      transform-origin: 460px 265px;
+    }
+    .sheen {
+      animation: sheenSweep 11s ease-in-out infinite;
+    }
+    .pulse-ring {
+      animation: pulseRing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      transform-origin: 65px 56px;
+    }
+    .role-1 { animation: cycleRole 12s ease-in-out 0s infinite; }
+    .role-2 { opacity: 0; animation: cycleRole 12s ease-in-out -8s infinite; }
+    .role-3 { opacity: 0; animation: cycleRole 12s ease-in-out -4s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb-a, .orb-b, .orb-c, .sheen, .pulse-ring, .role-1, .role-2, .role-3 { animation: none !important; }
+      .role-1 { opacity: 1 !important; }
+      .role-2, .role-3 { opacity: 0 !important; }
+    }
+
+    @keyframes driftA {
+      0%   { transform: translate(0px, 0px) scale(1); }
+      50%  { transform: translate(34px, 18px) scale(1.08); }
+      100% { transform: translate(-18px, 28px) scale(0.96); }
+    }
+    @keyframes driftB {
+      0%   { transform: translate(0px, 0px) scale(1); }
+      50%  { transform: translate(-36px, -22px) scale(1.1); }
+      100% { transform: translate(20px, -12px) scale(0.95); }
+    }
+    @keyframes driftC {
+      0%   { transform: translate(0px, 0px) scale(0.95); opacity: 0.42; }
+      100% { transform: translate(24px, -18px) scale(1.12); opacity: 0.62; }
+    }
+    @keyframes sheenSweep {
+      0%, 62% { transform: translateX(-340px) skewX(-22deg); opacity: 0; }
+      72%     { opacity: 1; }
+      94%     { transform: translateX(1180px) skewX(-22deg); opacity: 0.9; }
+      100%    { transform: translateX(1240px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes pulseRing {
+      0%   { transform: scale(1); opacity: 0.75; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes cycleRole {
+      0%     { opacity: 1; transform: translateY(0px); }
+      26%    { opacity: 1; transform: translateY(0px); }
+      32%    { opacity: 0; transform: translateY(-6px); }
+      94%    { opacity: 0; transform: translateY(6px); }
+      100%   { opacity: 1; transform: translateY(0px); }
+    }
+  </style>
+
+  <!-- Rounded Stage Container -->
+  <g clip-path="url(#stageClip)">
+    <rect x="8" y="8" width="884" height="314" fill="url(#stageBg)"/>
+    <rect x="8" y="8" width="884" height="314" fill="url(#microGrid)"/>
+
+    <!-- Backlit Liquid Caustic Orbs (refracting through glass) -->
+    <g filter="url(#orbBlur)">
+      <ellipse class="orb-a" cx="185" cy="92" rx="180" ry="118" fill="#0EA5E9" fill-opacity="0.34"/>
+      <ellipse class="orb-b" cx="725" cy="242" rx="200" ry="125" fill="#6366F1" fill-opacity="0.36"/>
+      <ellipse class="orb-c" cx="465" cy="285" rx="175" ry="90" fill="#38BDF8" fill-opacity="0.24"/>
+      <ellipse cx="760" cy="65" rx="120" ry="75" fill="#A5F3FC" fill-opacity="0.16"/>
+    </g>
+
+    <!-- Primary Frosted Liquid Glass Card -->
+    <g filter="url(#cardShadow)">
+      <rect x="26" y="24" width="848" height="282" rx="22" fill="url(#glassFill)"/>
+    </g>
+
+    <!-- Clipped Internal Liquid Glass Reflections -->
+    <g clip-path="url(#glassClip)">
+      <!-- Subtle Concave Top Liquid Lens Reflection -->
+      <path d="M 26 24 L 874 24 L 874 72 Q 450 116 26 72 Z" fill="url(#lensGlint)"/>
+      <!-- Ambient Top-Edge Specular Catchlight -->
+      <line x1="90" y1="25" x2="810" y2="25" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+      <!-- Slow Animated Diagonal Glass Sheen -->
+      <rect class="sheen" x="0" y="0" width="210" height="330" fill="url(#sheenGrad)"/>
+    </g>
+
+    <!-- Refractive Glass Bezel Border -->
+    <rect x="26.5" y="24.5" width="847" height="281" rx="21.5" stroke="url(#glassRim)" stroke-width="1.2"/>
+
+    <!-- Top Glass Telemetry Bar -->
+    <!-- Left Status Pill -->
+    <rect x="48" y="42" width="330" height="28" rx="14" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="0.9"/>
+    <circle class="pulse-ring" cx="65" cy="56" r="4" fill="#34D399"/>
+    <circle cx="65" cy="56" r="3.6" fill="#34D399"/>
+    <text x="79" y="59.5" class="mono" font-size="10" font-weight="600" letter-spacing="1.15" fill="#CBD5E1">AVAILABLE FOR COLLABORATION · FULL-STACK</text>
+
+    <!-- Right Credential Pill -->
+    <rect x="668" y="42" width="184" height="28" rx="14" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="0.9"/>
+    <text x="760" y="59.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" letter-spacing="1.15" fill="#BAE6FD">CLSU BSIT · TESDA NC II</text>
+
+    <!-- Editorial Hero Centerpiece -->
+    <text x="450" y="130" text-anchor="middle" class="sans" font-size="37" font-weight="700" letter-spacing="-0.65" fill="url(#nameGrad)">Jay-ar Saturno De Guzman</text>
+
+    <!-- Animated Formal Role Subtitle Ticker -->
+    <g>
+      <text x="450" y="162" text-anchor="middle" class="sans role-1" font-size="15.5" font-weight="500" letter-spacing="0.45" fill="#7DD3FC">Full-Stack Web Developer  ·  Laravel &amp; React Architecture</text>
+      <text x="450" y="162" text-anchor="middle" class="sans role-2" font-size="15.5" font-weight="500" letter-spacing="0.45" fill="#A5B4FC">Systems Engineer  ·  Enterprise &amp; POS Web Platforms</text>
+      <text x="450" y="162" text-anchor="middle" class="sans role-3" font-size="15.5" font-weight="500" letter-spacing="0.45" fill="#67E8F9">Interface Craftsman  ·  Glassmorphic &amp; Human-Centered UI</text>
+    </g>
+
+    <!-- Specular Hairline Divider -->
+    <line x1="290" y1="181" x2="610" y2="181" stroke="url(#ruleGrad)" stroke-width="1"/>
+    <circle cx="450" cy="181" r="2" fill="#BAE6FD" fill-opacity="0.85"/>
+
+    <!-- Mission Statement -->
+    <text x="450" y="207" text-anchor="middle" class="sans" font-size="13.5" font-weight="400" fill="#CBD5E1">“Turning real-world challenges into scalable web architectures</text>
+    <text x="450" y="227" text-anchor="middle" class="sans" font-size="13.5" font-weight="400" fill="#94A3B8">and sleek, human-centered digital experiences.”</text>
+
+    <!-- Bottom Frosted Core Focus Capsules -->
+    <g>
+      <!-- Pill 1 -->
+      <rect x="86" y="253" width="172" height="32" rx="16" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="0.9"/>
+      <circle cx="104" cy="269" r="3.2" fill="#38BDF8"/>
+      <text x="178" y="273" text-anchor="middle" class="sans" font-size="11.8" font-weight="500" fill="#E2E8F0">Laravel 11 &amp; PHP</text>
+
+      <!-- Pill 2 -->
+      <rect x="272" y="253" width="172" height="32" rx="16" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="0.9"/>
+      <circle cx="290" cy="269" r="3.2" fill="#818CF8"/>
+      <text x="364" y="273" text-anchor="middle" class="sans" font-size="11.8" font-weight="500" fill="#E2E8F0">React 19 &amp; Inertia</text>
+
+      <!-- Pill 3 -->
+      <rect x="458" y="253" width="172" height="32" rx="16" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="0.9"/>
+      <circle cx="476" cy="269" r="3.2" fill="#22D3EE"/>
+      <text x="550" y="273" text-anchor="middle" class="sans" font-size="11.8" font-weight="500" fill="#E2E8F0">Tailwind &amp; Glass UI</text>
+
+      <!-- Pill 4 -->
+      <rect x="644" y="253" width="172" height="32" rx="16" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="0.9"/>
+      <circle cx="662" cy="269" r="3.2" fill="#34D399"/>
+      <text x="738" y="273" text-anchor="middle" class="sans" font-size="11.8" font-weight="500" fill="#E2E8F0">MySQL &amp; POS Systems</text>
+    </g>
+  </g>
+
+  <!-- Outer Stage Subtle Rim -->
+  <rect x="8.5" y="8.5" width="883" height="313" rx="25.5" stroke="url(#stageRim)" stroke-width="1"/>
+</svg>

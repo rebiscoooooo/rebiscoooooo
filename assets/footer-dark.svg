@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" fill="none" role="img" aria-label="Jay-ar Saturno De Guzman — Closing Signature">
+  <title>Jay-ar Saturno De Guzman — Closing Signature</title>
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="8" y="8" width="884" height="106" rx="22"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A15"/>
+      <stop offset="50%" stop-color="#0C1326"/>
+      <stop offset="100%" stop-color="#070C18"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="8" y1="8" x2="892" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.36"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.32"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    .w1 { animation: waveDrift 14s ease-in-out infinite alternate; }
+    .w2 { animation: waveDriftB 18s ease-in-out infinite alternate; }
+    @keyframes waveDrift  { 0% { transform: translateX(-22px); } 100% { transform: translateX(22px); } }
+    @keyframes waveDriftB { 0% { transform: translateX(24px); } 100% { transform: translateX(-24px); } }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="8" y="8" width="884" height="106" fill="url(#bg)"/>
+    <g filter="url(#blur)">
+      <ellipse cx="220" cy="96" rx="180" ry="50" fill="#0EA5E9" fill-opacity="0.28"/>
+      <ellipse cx="680" cy="94" rx="190" ry="54" fill="#6366F1" fill-opacity="0.30"/>
+    </g>
+
+    <!-- Drifting Translucent Liquid Glass Waves -->
+    <path class="w1" d="M-40 76 C 140 44, 300 108, 490 74 C 660 44, 790 96, 950 68 L 950 125 L -40 125 Z" fill="url(#waveA)"/>
+    <path class="w2" d="M-40 88 C 160 112, 330 58, 520 86 C 700 112, 810 66, 950 84 L 950 125 L -40 125 Z" fill="url(#waveB)"/>
+
+    <!-- Specular Top Edge -->
+    <line x1="70" y1="9" x2="830" y2="9" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="0.9"/>
+
+    <text x="450" y="51" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" letter-spacing="0.2" fill="#F8FAFC">Jay-ar Saturno De Guzman  ·  Full-Stack Web Developer</text>
+    <text x="450" y="75" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.15" fill="#CBD5E1">ENGINEERED WITH CLARITY &amp; PRECISION  ·  OPEN TO MEANINGFUL COLLABORATIONS</text>
+  </g>
+
+  <rect x="8.5" y="8.5" width="883" height="105" rx="21.5" stroke="url(#rim)" stroke-width="1.1"/>
+</svg>

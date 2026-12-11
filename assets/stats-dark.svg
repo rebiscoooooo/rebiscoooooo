@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" fill="none" role="img" aria-label="GitHub Telemetry and Language Composition for rebiscoooooo">
+  <title>GitHub Telemetry &amp; Language Composition — rebiscoooooo</title>
+  <defs>
+    <clipPath id="stageClip">
+      <rect x="8" y="8" width="884" height="210" rx="24"/>
+    </clipPath>
+    <clipPath id="barClip">
+      <rect x="448" y="68" width="406" height="13" rx="6.5"/>
+    </clipPath>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="900" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B16"/><stop offset="50%" stop-color="#0B1222"/><stop offset="100%" stop-color="#080D1A"/>
+    </linearGradient>
+    <linearGradient id="stageRim" x1="8" y1="8" x2="892" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08"/><stop offset="100%" stop-color="#818CF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="paneFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="50%" stop-color="#E2E8F0" stop-opacity="0.04"/><stop offset="100%" stop-color="#93C5FD" stop-opacity="0.075"/>
+    </linearGradient>
+    <linearGradient id="paneRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.46"/><stop offset="42%" stop-color="#BAE6FD" stop-opacity="0.18"/><stop offset="100%" stop-color="#818CF8" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="barShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="orbBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#stageClip)">
+    <rect x="8" y="8" width="884" height="210" fill="url(#stageBg)"/>
+
+    <g filter="url(#orbBlur)">
+      <ellipse cx="195" cy="185" rx="165" ry="78" fill="#0EA5E9" fill-opacity="0.26"/>
+      <ellipse cx="690" cy="65" rx="185" ry="82" fill="#6366F1" fill-opacity="0.28"/>
+    </g>
+
+    <!-- Left Pane: Profile Telemetry -->
+    <rect x="26" y="24" width="386" height="178" rx="18" fill="url(#paneFill)" stroke="url(#paneRim)" stroke-width="1.1"/>
+    <line x1="56" y1="25" x2="382" y2="25" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="0.9"/>
+    <text x="44" y="49" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.25" fill="#7DD3FC">PROFILE TELEMETRY</text>
+    <text x="394" y="49" text-anchor="end" class="mono" font-size="10" font-weight="500" fill="#94A3B8">@rebiscoooooo</text>
+    
+      <g>
+        <rect x="44" y="64" width="169" height="54" rx="13" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/>
+        <circle cx="59" cy="81" r="2.8" fill="#38BDF8"/>
+        <text x="68" y="84" class="mono" font-size="9" font-weight="600" letter-spacing="0.8" fill="#94A3B8">PUBLIC REPOS</text>
+        <text x="58" y="107" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">4</text>
+      </g>
+      <g>
+        <rect x="223" y="64" width="169" height="54" rx="13" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/>
+        <circle cx="238" cy="81" r="2.8" fill="#818CF8"/>
+        <text x="247" y="84" class="mono" font-size="9" font-weight="600" letter-spacing="0.8" fill="#94A3B8">ACTIVE SINCE</text>
+        <text x="237" y="107" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">Jul 2024</text>
+      </g>
+      <g>
+        <rect x="44" y="128" width="169" height="54" rx="13" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/>
+        <circle cx="59" cy="145" r="2.8" fill="#22D3EE"/>
+        <text x="68" y="148" class="mono" font-size="9" font-weight="600" letter-spacing="0.8" fill="#94A3B8">FOLLOWERS</text>
+        <text x="58" y="171" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">3</text>
+      </g>
+      <g>
+        <rect x="223" y="128" width="169" height="54" rx="13" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/>
+        <circle cx="238" cy="145" r="2.8" fill="#34D399"/>
+        <text x="247" y="148" class="mono" font-size="9" font-weight="600" letter-spacing="0.8" fill="#94A3B8">TRACKED LANGUAGES</text>
+        <text x="237" y="171" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">5</text>
+      </g>
+
+    <!-- Right Pane: Language Composition -->
+    <rect x="428" y="24" width="446" height="178" rx="18" fill="url(#paneFill)" stroke="url(#paneRim)" stroke-width="1.1"/>
+    <line x1="458" y1="25" x2="844" y2="25" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="0.9"/>
+    <text x="448" y="49" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.25" fill="#A5B4FC">LANGUAGE COMPOSITION</text>
+    <text x="854" y="49" text-anchor="end" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#94A3B8">AUTO-SYNCED</text>
+
+    <!-- Liquid Glass Segmented Progress Bar -->
+    <rect x="448" y="68" width="406" height="13" rx="6.5" fill="#1E293B"/>
+    <g clip-path="url(#barClip)">
+      <rect x="448" y="68" width="312" height="13" fill="#38BDF8"/>
+        <rect x="760" y="68" width="65" height="13" fill="#818CF8"/>
+        <rect x="825" y="68" width="27" height="13" fill="#22D3EE"/>
+        <rect x="852" y="68" width="2" height="13" fill="#34D399"/>
+      <rect x="448" y="68" width="406" height="7" fill="url(#barShine)"/>
+    </g>
+    <rect x="448.5" y="68.5" width="405" height="12" rx="6" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.8"/>
+
+    <!-- Language Breakdown Tiles -->
+    
+      <g>
+        <rect x="448" y="96" width="194" height="26" rx="9" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/>
+        <circle cx="462" cy="109" r="4" fill="#38BDF8"/>
+        <text x="474" y="113" class="sans" font-size="12" font-weight="600" fill="#F8FAFC">JavaScript</text>
+        <text x="630" y="113" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#94A3B8">76.6%</text>
+      </g>
+      <g>
+        <rect x="654" y="96" width="194" height="26" rx="9" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/>
+        <circle cx="668" cy="109" r="4" fill="#818CF8"/>
+        <text x="680" y="113" class="sans" font-size="12" font-weight="600" fill="#F8FAFC">PHP</text>
+        <text x="836" y="113" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#94A3B8">16.0%</text>
+      </g>
+      <g>
+        <rect x="448" y="130" width="194" height="26" rx="9" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/>
+        <circle cx="462" cy="143" r="4" fill="#22D3EE"/>
+        <text x="474" y="147" class="sans" font-size="12" font-weight="600" fill="#F8FAFC">CSS</text>
+        <text x="630" y="147" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#94A3B8">6.7%</text>
+      </g>
+      <g>
+        <rect x="654" y="130" width="194" height="26" rx="9" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/>
+        <circle cx="668" cy="143" r="4" fill="#34D399"/>
+        <text x="680" y="147" class="sans" font-size="12" font-weight="600" fill="#F8FAFC">HTML</text>
+        <text x="836" y="147" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#94A3B8">0.5%</text>
+      </g>
+
+    <text x="448" y="187" class="mono" font-size="9.5" fill="#94A3B8">Synced 2026-12-11 UTC · Public repository code distribution</text>
+    <text x="854" y="187" text-anchor="end" class="sans" font-size="10" font-weight="500" fill="#CBD5E1">Laravel · React · JS</text>
+  </g>
+
+  <rect x="8.5" y="8.5" width="883" height="209" rx="23.5" stroke="url(#stageRim)" stroke-width="1"/>
+</svg>
