@@ -13,7 +13,7 @@
 
 <!-- Interactive Clickable Liquid Glass Action Dock -->
 <p align="center">
-  <a href="https://portfolio-two-eta-jeoruvlfrz.vercel.app" target="_blank" rel="noopener noreferrer">
+  <a href="https://jrsdg-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/dock-portfolio-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/dock-portfolio-light.svg" />
